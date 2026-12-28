@@ -1,14 +1,14 @@
 # AirFit — Bag Compatibility Concept
 
-> **A concept: what if a luggage manufacturer certified its bags against
-> each airline's actual rules?**
+> **A concept: what if a luggage manufacturer certified its bags against each airline's actual rules?**
 
 This is a **personal project and proof of concept**. I imagined a luggage
 company — *AirFit* — whose differentiator is that it maintains **verified,
 airline-certified dimension and weight data**, and uses it to tell customers
 exactly which of its bags each airline will accept.
 
-AirFit does not exist. Dimensions, classes and all the rest of the data are illustrative. The idea is the point.
+AirFit does not exist. Dimensions, classes and all the rest of the data are
+illustrative. The idea is the point.
 
 ---
 
@@ -97,10 +97,6 @@ Pan Am, American Airlines, United Airlines, Condor.
 
 > **Note:** The rules are illustrative for the prototype and are not
 > guaranteed to reflect current airline policy.
-
----
-
-## How Certification Would Work
 
 A product is **certified** for an airline and cabin class if and only if all
 of the following hold against that airline's rule:
