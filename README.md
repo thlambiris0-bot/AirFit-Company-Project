@@ -98,5 +98,3 @@ Pan Am, American Airlines, United Airlines, Condor.
 > **Note:** The rules are illustrative for the prototype and are not
 > guaranteed to reflect current airline policy.
 
-A product is **certified** for an airline and cabin class if and only if all
-of the following hold against that airline's rule:
